@@ -1,7 +1,14 @@
 [
-  {
-    "name": "Mentor TBD",
-    "role": "Industry mentor",
-    "image": "/assets/Learnathon/learnathon.png"
-  }
+  { "name": "Evan", "role": "Audio design, sound integration, Unreal", "image": "/assets/CosmicJam/mentors/evan.jpg" },
+  { "name": "Mauricio", "role": "Unity, Unreal, Game design", "image": "/assets/CosmicJam/mentors/mauricio.jpg" },
+  { "name": "Aidan", "role": "Unity", "image": "/assets/CosmicJam/mentors/aidan.jpg" },
+  { "name": "Alina", "role": "Unity", "image": "/assets/CosmicJam/mentors/alina.jpg" },
+  { "name": "Nyx", "role": "Unreal, Godot, Game design, music & sound", "image": "/assets/CosmicJam/mentors/nyx.jpg" },
+  { "name": "Ba Anh", "role": "Unity", "image": "/assets/CosmicJam/mentors/baanh.jpg" },
+  { "name": "Simon", "role": "Unreal, Game Design", "image": "/assets/CosmicJam/mentors/simon.jpg" },
+  { "name": "Kelly", "role": "Unity, Programming", "image": "/assets/CosmicJam/mentors/kelly.jpg" },
+  { "name": "Rémy", "role": "Unity, Programming", "image": "/assets/CosmicJam/mentors/remy.jpg" },
+  { "name": "Hugo", "role": "Unity, Programming", "image": "/assets/CosmicJam/mentors/hugo.jpg" },
+  { "name": "Devrin", "role": "Unity, Game Feel & “Core of Play”", "image": "/assets/CosmicJam/mentors/devrin.jpg" },
+  { "name": "Craig", "role": "Unity, Programming, Game Design", "image": "/assets/CosmicJam/mentors/craig.jpg" }
 ]
